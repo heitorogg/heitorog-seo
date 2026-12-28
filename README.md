@@ -102,6 +102,3 @@ python scripts/test_scripts.py
 
 Não coloque chaves, tokens nem exports de clientes neste repositório.
 
-## Licença e créditos
-
-[MIT](LICENSE). Inclui material de [claude-seo](https://github.com/AgriciDaniel/claude-seo) e [marketingskills](https://github.com/coreyhaines31/marketingskills), também MIT. Detalhes em [NOTICE.md](NOTICE.md).

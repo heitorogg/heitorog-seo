@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+# relatórios gerados: <dominio>-seo/
+/*-seo/

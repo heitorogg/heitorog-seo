@@ -28,7 +28,7 @@ def pasta_dados():
         base = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
     else:
         base = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share"))
-    return base / "heitorog-seo"
+    return base / "retailhub-seo"
 
 
 def main():

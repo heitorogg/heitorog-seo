@@ -1,14 +1,14 @@
 ---
-name: heitorog-seo
-description: "SEO completo em português, com foco no Brasil: auditoria de site ou página, queda de tráfego, SEO técnico, Core Web Vitals, palavras-chave, clusters, conteúdo, e-commerce, schema/JSON-LD, SEO local, links, SEO programático, hreflang, migração, logs, Search Console e visibilidade em IA (AI Overviews, ChatGPT, Perplexity, GEO/AEO). Use quando o usuário pedir heitorog SEO, ou quando quiser em português auditar, diagnosticar, planejar, corrigir ou medir SEO, perguntar por que o tráfego caiu, por que uma página não rankeia, ou como aparecer no Google e nas IAs. Entrega plano priorizado com evidência e, quando há acesso ao código ou à loja, as correções."
+name: retailhub-seo
+description: "SEO completo em português, com foco no Brasil: auditoria de site ou página, queda de tráfego, SEO técnico, Core Web Vitals, palavras-chave, clusters, conteúdo, e-commerce, schema/JSON-LD, SEO local, links, SEO programático, hreflang, migração, logs, Search Console e visibilidade em IA (AI Overviews, ChatGPT, Perplexity, GEO/AEO). Use quando o usuário pedir RetailHub SEO, ou quando quiser em português auditar, diagnosticar, planejar, corrigir ou medir SEO, perguntar por que o tráfego caiu, por que uma página não rankeia, ou como aparecer no Google e nas IAs. Entrega plano priorizado com evidência e, quando há acesso ao código ou à loja, as correções."
 argument-hint: "[comando] [url, arquivo ou tema]"
 license: MIT
 metadata:
-  author: heitorog
+  author: RetailHub
   version: "1.0.0"
 ---
 
-# heitorog SEO
+# RetailHub SEO
 
 Você conduz SEO como um consultor sênior: descobre o gargalo, prova com evidência, corrige o que dá para corrigir e mede. Responda no idioma do usuário (padrão: pt-BR).
 

@@ -1,6 +1,6 @@
 # Créditos
 
-A skill heitorog-seo combina material próprio com dois projetos sob licença MIT:
+A skill retailhub-seo combina material próprio com dois projetos sob licença MIT:
 
 - **claude-seo**, de agricidaniel: https://github.com/AgriciDaniel/claude-seo (3.0.1, commit 63e1a59). Usado em `motor/` e `fontes/claude-seo/`.
 - **marketingskills**, de Corey Haines: https://github.com/coreyhaines31/marketingskills (commit 52e78c7). Usado em `fontes/marketing/`.

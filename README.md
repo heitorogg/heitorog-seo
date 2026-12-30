@@ -1,4 +1,4 @@
-# heitorog SEO
+# RetailHub SEO
 
 Skill de SEO para o Claude Code, em português e com foco no Brasil. Ela audita o site, encontra o gargalo com evidência, prioriza as correções e, quando tem acesso ao código ou à loja, corrige.
 
@@ -9,31 +9,31 @@ Precisa do [Claude Code](https://claude.com/claude-code), do Git e, para os scri
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/heitorogg/heitorog-seo.git "$HOME\.claude\skills\heitorog-seo"
+git clone https://github.com/retailhubcode/retailhub-seo.git "$HOME\.claude\skills\retailhub-seo"
 ```
 
 Mac e Linux:
 
 ```bash
-git clone https://github.com/heitorogg/heitorog-seo.git ~/.claude/skills/heitorog-seo
+git clone https://github.com/retailhubcode/retailhub-seo.git ~/.claude/skills/retailhub-seo
 ```
 
-Abra uma sessão nova do Claude Code. Se a pasta `heitorog-seo` já existir em `skills`, renomeie ou remova a antiga antes de clonar.
+Abra uma sessão nova do Claude Code. Se a pasta `retailhub-seo` já existir em `skills`, renomeie ou remova a antiga antes de clonar.
 
 Para atualizar depois, no Windows:
 
 ```powershell
-git -C "$HOME\.claude\skills\heitorog-seo" pull
+git -C "$HOME\.claude\skills\retailhub-seo" pull
 ```
 
-No Mac e Linux, use `git -C ~/.claude/skills/heitorog-seo pull`.
+No Mac e Linux, use `git -C ~/.claude/skills/retailhub-seo pull`.
 
 ## Como usar
 
 Chame pelo comando ou só descreva o problema:
 
 ```
-/heitorog-seo auditar https://exemplo.com.br
+/retailhub-seo auditar https://exemplo.com.br
 ```
 
 > Meu tráfego caiu no mês passado, descobre por quê: exemplo.com.br
